@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Kelola Undangan</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="page-shell admin-shell">
+    <section class="hero admin-hero">
+      <p class="eyebrow">Admin Panel</p>
+      <h1>Kelola Undangan</h1>
+      <p class="event-date">Supabase + WhatsApp</p>
+      <div class="card admin-card">
+        <h2>Tambah Tamu Baru</h2>
+        <form id="adminAddForm" class="admin-form">
+          <label>
+            Nama Tamu
+            <input type="text" id="adminGuestName" placeholder="Nama tamu" required />
+          </label>
+          <label>
+            Nomor WhatsApp
+            <input type="tel" id="adminGuestPhone" placeholder="0812xxxx" required />
+          </label>
+          <label>
+            Status
+            <select id="adminGuestStatus" required>
+              <option value="Hadir">Hadir</option>
+              <option value="Tidak Hadir">Tidak Hadir</option>
+            </select>
+          </label>
+          <button type="submit">Tambah Tamu</button>
+        </form>
+      </div>
+
+      <div class="card admin-card">
+        <h2>Daftar RSVP</h2>
+        <div id="adminList" class="admin-list">Memuat data...</div>
+      </div>
+
+      <p class="admin-link"><a href="index.html">Kembali ke Halaman Utama</a></p>
+    </section>
+  </main>
+</body>
+</html>

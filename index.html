@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soveniran Pernikahan Ega & Nia</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero">
+      <p class="eyebrow">Undangan Digital</p>
+      <h1>Ega & Nia</h1>
+      <p class="event-date">20 Juni 2026</p>
+      <p class="event-location">Indramayu • Tangerang</p>
+      <div class="card info-card">
+        <h2>Detail Mempelai</h2>
+        <div class="couple-grid">
+          <div>
+            <h3>Mempelai Pria</h3>
+            <p><strong>Nama:</strong> Ega Lana Wibowo</p>
+            <p><strong>Panggilan:</strong> Ega</p>
+            <p><strong>Kota:</strong> Indramayu</p>
+            <p><strong>Alamat:</strong> JL. Nyi Resik Blok Askal, RT 022/RW 001, Desa Sindang, Kec. Sindang</p>
+            <p><strong>Orang tua:</strong> Pramuji</p>
+            <p><strong>No. Rek:</strong> 2079015536</p>
+          </div>
+          <div>
+            <h3>Mempelai Wanita</h3>
+            <p><strong>Nama:</strong> Karunia Riski Apri Hesi</p>
+            <p><strong>Panggilan:</strong> Nia</p>
+            <p><strong>Kota:</strong> Tangerang</p>
+            <p><strong>Alamat:</strong> Kp. Jati, RT 002/RW 003, Kel/Desa Jatiuwung, Kec. Cibodas</p>
+            <p><strong>Orang tua:</strong> Suherman</p>
+            <p><strong>No. Rek:</strong> 2079015536</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card event-card">
+        <h2>Acara Soveniran</h2>
+        <p>Waktu: 20 Juni 2026</p>
+        <p>Tempat: Silakan hubungi tuan rumah untuk detail lokasi undangan.</p>
+      </div>
+
+      <div class="card action-card">
+        <h2>Pesan Whatsapp</h2>
+        <p>Gunakan tombol di bawah untuk mengirim undangan melalui WhatsApp.</p>
+        <a class="button" id="whatsappButton" target="_blank" rel="noreferrer">Kirim Undangan via WhatsApp</a>
+      </div>
+
+      <div class="card form-card">
+        <h2>Konfirmasi Kehadiran</h2>
+        <form id="rsvpForm">
+          <label>
+            Nama Tamu
+            <input type="text" id="guestName" placeholder="Masukkan nama Anda" required />
+          </label>
+          <label>
+            Nomor WhatsApp
+            <input type="tel" id="guestPhone" placeholder="0812xxxx" required />
+          </label>
+          <label>
+            Kehadiran
+            <select id="guestStatus" required>
+              <option value="Hadir">Hadir</option>
+              <option value="Tidak Hadir">Tidak Hadir</option>
+            </select>
+          </label>
+          <label>
+            Pesan Tambahan
+            <textarea id="guestMessage" placeholder="Ucapan atau catatan" rows="3"></textarea>
+          </label>
+          <button type="submit">Kirim Konfirmasi</button>
+        </form>
+        <p class="notice" id="rsvpNotice"></p>
+      </div>
+
+      <p class="admin-link">Admin? <a href="admin.html">Kelola Undangan</a></p>
+    </section>
+  </main>
+</body>
+</html>
